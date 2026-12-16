@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Parallax Live Wallpaper</string>
+    <string name="wallpaper_name">Parallax Wallpaper</string>
+    <string name="wallpaper_description">Smooth gyroscope-based parallax effect for your wallpaper</string>
+    <string name="settings_title">Wallpaper Settings</string>
+    
+    <!-- Settings -->
+    <string name="setting_image_source">Image Source</string>
+    <string name="setting_image_source_summary">Choose wallpaper image</string>
+    <string name="setting_parallax_strength">Parallax Strength</string>
+    <string name="setting_parallax_strength_summary">Adjust how much the image moves</string>
+    <string name="setting_smoothing">Smoothing</string>
+    <string name="setting_smoothing_summary">Higher = smoother but more lag</string>
+    <string name="setting_sensor_type">Sensor Type</string>
+    <string name="setting_sensor_type_summary">Rotation Vector (recommended) or Gyroscope</string>
+    <string name="setting_battery_saver">Battery Saver Mode</string>
+    <string name="setting_battery_saver_summary">Reduces sensor frequency when not visible</string>
+    <string name="setting_show_fps">Show FPS</string>
+    <string name="setting_show_fps_summary">Display frame rate for debugging</string>
+    
+    <!-- Sensor Types -->
+    <string name="sensor_rotation_vector">Rotation Vector (Best)</string>
+    <string name="sensor_gyroscope">Gyroscope</string>
+    <string name="sensor_game_rotation_vector">Game Rotation Vector</string>
+    
+    <!-- Image Sources -->
+    <string name="image_default">Default Gradient</string>
+    <string name="image_gallery">From Gallery</string>
+    <string name="image_solid_color">Solid Color</string>
+    
+    <!-- Preview -->
+    <string name="preview_title">Preview</string>
+    <string name="apply_wallpaper">Set as Wallpaper</string>
+    <string name="open_settings">Settings</string>
+</resources>

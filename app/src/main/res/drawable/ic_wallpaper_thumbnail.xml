@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="#6750A4"
+                android:endColor="#00B5B5"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- Parallax layers representation -->
+    <item android:left="16dp" android:right="16dp" android:top="16dp" android:bottom="16dp">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="#80FFFFFF" />
+                    <corners android:radius="8dp" />
+                </shape>
+            </item>
+            <item android:left="4dp" android:top="4dp">
+                <shape android:shape="rectangle">
+                    <solid android:color="#60000000" />
+                    <corners android:radius="6dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</layer-list>
