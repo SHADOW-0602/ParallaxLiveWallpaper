@@ -65,12 +65,15 @@ jobs:
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
 
+      - name: Fix gradlew line endings
+        run: sed -i 's/\r$//' gradlew
+
       - name: Build Release APK
         env:
           ANDROID_SDK_ROOT: ${{ runner.temp }}/android-sdk
         run: |
           export PATH="${{ runner.temp }}/android-sdk/cmdline-tools/latest/bin:${{ runner.temp }}/android-sdk/platform-tools:$PATH"
-          ./gradlew assembleRelease --no-daemon
+          bash gradlew assembleRelease --no-daemon
 
       - name: Find APK
         id: find_apk
