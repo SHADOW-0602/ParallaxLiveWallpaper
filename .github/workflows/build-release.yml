@@ -34,11 +34,7 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
         with:
-          packages: |
-            platforms;android-34
-            build-tools;34.0.0
-            platform-tools
-            cmdline-tools;latest
+          packages: platforms;android-34,build-tools;34.0.0,platform-tools,cmdline-tools;latest
 
       - name: Cache Gradle packages
         uses: actions/cache@v4
