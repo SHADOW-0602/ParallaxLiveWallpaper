@@ -58,7 +58,7 @@ jobs:
           path: |
             ~/.gradle/caches
             ~/.gradle/wrapper
-          key: ${{ runner.os }}-gradle-v23-${{ github.run_id }}
+          key: ${{ runner.os }}-gradle-v24-${{ github.run_id }}
           restore-keys: |
             ${{ runner.os }}-gradle-
 
