@@ -63,8 +63,7 @@ dependencies {
     implementation("androidx.core:core-ktx:1.12.0")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.7.0")
     
-    // Wallpaper Service
-    implementation("androidx.wallpaper:wallpaper:1.0.0")
+    // Wallpaper Service is part of Android framework (no extra dependency needed)
     
     // Image Loading - Coil (Kotlin-first, lightweight)
     implementation("io.coil-kt:coil:2.5.0")
