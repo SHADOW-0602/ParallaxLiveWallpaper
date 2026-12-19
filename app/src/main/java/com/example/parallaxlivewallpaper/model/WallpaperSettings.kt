@@ -61,7 +61,7 @@ data class WallpaperSettings(
                 .putString(KEY_SENSOR_TYPE, settings.sensorType.name)
                 .putBoolean(KEY_BATTERY_SAVER, settings.batterySaverEnabled)
                 .putString(KEY_IMAGE_SOURCE, settings.imageSource.name)
-                .putString(KEY_CUSTOM_IMAGE_URI, settings.customImageUri ?? "")
+                .putString(KEY_CUSTOM_IMAGE_URI, if (settings.customImageUri != null) settings.customImageUri else "")
                 .putBoolean(KEY_SHOW_FPS, settings.showFps)
                 .apply()
         }
