@@ -72,6 +72,9 @@ dependencies {
     // Coroutines for sensor handling
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
     
+    // Material Components for XML themes
+    implementation("com.google.android.material:material:1.11.0")
+    
     // Jetpack Compose (for settings UI)
     implementation(platform("androidx.compose:compose-bom:2023.08.00"))
     implementation("androidx.compose.ui:ui")

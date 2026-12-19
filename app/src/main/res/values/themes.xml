@@ -1,5 +1,5 @@
 <resources>
-    <style name="Theme.ParallaxLiveWallpaper" parent="Theme.Material3.DayNight.NoActionBar">
+    <style name="Theme.ParallaxLiveWallpaper" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <item name="colorPrimary">@color/purple_700</item>
         <item name="colorPrimaryVariant">@color/purple_200</item>
         <item name="colorOnPrimary">@color/white</item>
@@ -12,7 +12,7 @@
         <item name="android:windowLightNavigationBar">false</item>
     </style>
 
-    <style name="Theme.ParallaxLiveWallpaper.Settings" parent="Theme.Material3.DayNight">
+    <style name="Theme.ParallaxLiveWallpaper.Settings" parent="Theme.MaterialComponents.DayNight">
         <item name="colorPrimary">@color/purple_700</item>
         <item name="colorPrimaryVariant">@color/purple_200</item>
         <item name="colorOnPrimary">@color/white</item>
